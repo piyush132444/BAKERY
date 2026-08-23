@@ -1,0 +1,31 @@
+/* 1. Make width and height calculations easier to understand */
+* {
+  box-sizing: border-box;
+}
+
+/* 2. Start with one column on small screens */
+.features {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* 3. Give each card visible boundaries */
+.card {
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+/* 4. At 768px and above, use two columns */
+@media (min-width: 768px) {
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 5. At 1024px and above, use three columns */
+@media (min-width: 1024px) {
+  .features {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
